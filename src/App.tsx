@@ -4,7 +4,7 @@ const CONTACT = {
   email: 'ruslnhiniz11@gmail.com',
   phone: '+7 775 989 76 60',
   phoneHref: '+77759897660',
-  github: 'https://github.com/RuslanHinizov',
+  github: 'https://github.com/RuslanKhinizov',
 }
 
 const PROJECTS = [
@@ -15,7 +15,7 @@ const PROJECTS = [
     body: 'Real-time parking-violation detection across 8–12 RTSP cameras. C++ DeepStream pipeline, YOLO11s on TensorRT, NvDCF tracking, OSNet re-identification. Kazakhstan plate recognition and automatic PDF penalty cards in KZ/RU/EN.',
     stack: ['C++/DeepStream', 'YOLO11s', 'Kafka', 'FastAPI', 'PostGIS', 'React'],
     metric: '4,700+ observations/sec · 566 automated tests',
-    href: 'https://github.com/RuslanHinizov/ParkGuard-KZ-V2-Linux',
+    href: 'https://github.com/RuslanKhinizov/ParkGuard-KZ-V2-Linux',
   },
   {
     name: 'Turniket',
@@ -24,7 +24,7 @@ const PROJECTS = [
     body: 'Turnstile access and attendance platform for a school network. Role-based access, live Socket.IO event feed, anti-passback logic, Excel reports. TCP bridge to ZKTeco palm-vein readers, decoupled from the panel via an HTTP ingest endpoint.',
     stack: ['FastAPI', 'SQLAlchemy', 'PostgreSQL', 'React 19', 'Docker'],
     metric: 'Optional Telegram notifications for parents',
-    href: 'https://github.com/RuslanHinizov/Turniket',
+    href: 'https://github.com/RuslanKhinizov/Turniket',
   },
   {
     name: 'AYU ColorizeX',
@@ -33,7 +33,7 @@ const PROJECTS = [
     body: 'Photo and video colorization and restoration as a full SaaS platform. Credit system, Stripe subscriptions, role-based access, admin panel with live GPU/CPU/RAM monitoring, four-language interface.',
     stack: ['PyTorch', 'DDColor', 'Real-ESRGAN', 'Celery/Redis', 'React 19'],
     metric: 'EN / TR / RU / KZ interface',
-    href: 'https://github.com/RuslanHinizov/AYU-Colorize-X',
+    href: 'https://github.com/RuslanKhinizov/AYU-Colorize-X',
   },
   {
     name: 'ParkGuard KZ',
@@ -42,7 +42,7 @@ const PROJECTS = [
     body: 'Vehicle detection with multi-object tracking and Kazakhstan plate OCR. Zone-based violation logic running against Hikvision IP cameras.',
     stack: ['YOLOv8', 'nomeroff-net', 'FastAPI', 'React'],
     metric: 'Live RTSP stream analysis',
-    href: 'https://github.com/RuslanHinizov/ParkGuard-KZ',
+    href: 'https://github.com/RuslanKhinizov/ParkGuard-KZ',
   },
   {
     name: 'Face-Tracking Attendance',
@@ -51,7 +51,7 @@ const PROJECTS = [
     body: 'Real-time face-recognition attendance for classrooms, with multi-camera support and an analytics dashboard.',
     stack: ['YOLOv5-Face', 'ArcFace', 'DeepSORT', 'FastAPI'],
     metric: 'Multi-camera',
-    href: 'https://github.com/RuslanHinizov/Face-Tracking-AI-Classroom-Attendance',
+    href: 'https://github.com/RuslanKhinizov/Face-Tracking-AI-Classroom-Attendance',
   },
   {
     name: 'Forest Fire Detection',
@@ -60,7 +60,7 @@ const PROJECTS = [
     body: 'YOLOv8 model trained to detect fire and smoke in video streams, served through a multi-camera dashboard with live MJPEG streaming and per-region alerts.',
     stack: ['YOLOv8', 'Flask', 'OpenCV'],
     metric: 'Per-region alerts',
-    href: 'https://github.com/RuslanHinizov/Forest-Fire-Detection',
+    href: 'https://github.com/RuslanKhinizov/Forest-Fire-Detection',
   },
 ]
 
@@ -147,7 +147,7 @@ function Rail() {
           </li>
           <li>
             <a className="hover:text-signal" href={CONTACT.github} target="_blank" rel="noreferrer">
-              github.com/RuslanHinizov
+              github.com/RuslanKhinizov
             </a>
           </li>
         </ul>
@@ -279,7 +279,7 @@ export default function App() {
         <Background />
         <footer className="border-rule text-slate-soft mt-24 border-t pt-6 font-mono text-[11px]">
           Built with React and Vite. Source on{' '}
-          <a className="hover:text-signal underline" href={`${CONTACT.github}/RuslanHinizov.github.io`}>
+          <a className="hover:text-signal underline" href={`${CONTACT.github}/RuslanKhinizov.github.io`}>
             GitHub
           </a>
           .
